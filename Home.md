@@ -1,0 +1,3 @@
+# uTmost
+
+A program that fulfills the void of developers that concludes themselves out of nowhere due to lack of discipline. The purpose of this concept is to produce an alternative that surpasses the boredom and release a fuel that driven by their desires that they once stopped. Lack of fulfillment that often gets in our ways most of the time, will be prevented entirely, for its purpose is to bring fuel to those who desire to fill emptiness of their minds when trying to complete systems.
